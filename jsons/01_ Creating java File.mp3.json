@@ -1,0 +1,390 @@
+{
+  "chunks": [
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 0.0,
+      "end": 4.0,
+      "text": " Hi everyone, today we are going to write our first code in Java."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 4.0,
+      "end": 10.0,
+      "text": " And to write this code, we will use a code editor called Visual Studio Code."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 10.0,
+      "end": 12.0,
+      "text": " Now what is a code editor?"
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 12.0,
+      "end": 16.0,
+      "text": " Like we used to study any subject, we used to study math, so where did we solve its notes?"
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 16.0,
+      "end": 18.0,
+      "text": " In the notebook."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 18.0,
+      "end": 22.0,
+      "text": " We used to study science, so we used to make science notes and write them in the notebook and practice."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 22.0,
+      "end": 27.0,
+      "text": " So to write such code, we need a software which is our code editor."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 27.0,
+      "end": 35.0,
+      "text": " Now in the market, there are many code editors available like Visual Studio Code, IntelliJ, Eclipse and many more."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 35.0,
+      "end": 41.0,
+      "text": " If you want, you can use any code editor for this course where Java is run or written."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 41.0,
+      "end": 46.0,
+      "text": " If you do not want to install any software, then there are many online code editors available."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 46.0,
+      "end": 48.0,
+      "text": " How to install them?"
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 48.0,
+      "end": 56.0,
+      "text": " For that, we have given you some helpful bonus links, videos, plus we have given you the names of some code editors which are very popular in the market."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 56.0,
+      "end": 63.0,
+      "text": " Now all the code editors we have told you are free of cost, means we do not have to pay anything to use them."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 63.0,
+      "end": 67.0,
+      "text": " So running Java and practicing it is completely free."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 67.0,
+      "end": 70.0,
+      "text": " Now we are going to start our first Java code."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 70.0,
+      "end": 74.0,
+      "text": " So you must be seeing this opening window of Visual Studio Code on the screen."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 74.0,
+      "end": 77.0,
+      "text": " Here I have some extra files."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 77.0,
+      "end": 79.0,
+      "text": " This is not happening in your VS Code."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 79.0,
+      "end": 81.0,
+      "text": " Why not?"
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 81.0,
+      "end": 85.0,
+      "text": " Because I have already written a lot of code in my VS Code, so those files are visible slowly."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 86.0,
+      "end": 90.0,
+      "text": " But if you have just opened it, then the welcome screen will be completely empty."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 90.0,
+      "end": 94.0,
+      "text": " But here there will be an option of start and a new file will be coming below."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 94.0,
+      "end": 97.0,
+      "text": " We can create a new file from the new file."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 97.0,
+      "end": 101.0,
+      "text": " So a new file has been created in our VS Code."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 101.0,
+      "end": 106.0,
+      "text": " And before writing anything in this file, what we will do is save this file."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 106.0,
+      "end": 109.0,
+      "text": " To save the file in a computer, we have pressed Ctrl S."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 109.0,
+      "end": 112.0,
+      "text": " We are going to save this file on the desktop."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 112.0,
+      "end": 114.0,
+      "text": " We will create a new folder on the desktop."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 114.0,
+      "end": 119.0,
+      "text": " We will name it Java Programming Language."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 119.0,
+      "end": 122.0,
+      "text": " We have created the folder."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 122.0,
+      "end": 128.0,
+      "text": " And we will name it javabasics.java."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 128.0,
+      "end": 131.0,
+      "text": " Now we have taken the name of our file javabasics."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 131.0,
+      "end": 133.0,
+      "text": " And what is the extension given to it?"
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 133.0,
+      "end": 135.0,
+      "text": " It has been given an extension.java."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 135.0,
+      "end": 136.0,
+      "text": " Now what is the extension?"
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 136.0,
+      "end": 141.0,
+      "text": " Whenever we save a file in our computer, there is always a dot something in the name of that file."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 141.0,
+      "end": 146.0,
+      "text": " You must have noticed that if you have run a laptop or computer in childhood, there were dot txt files."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 146.0,
+      "end": 149.0,
+      "text": " So that is our most basic text file."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 149.0,
+      "end": 153.0,
+      "text": " Where we write only the sentences of English, paragraphs, etc."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 153.0,
+      "end": 159.0,
+      "text": " Similarly, if you want to make a file of Java, then you will always have to add dot java after the name of the file."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 159.0,
+      "end": 164.0,
+      "text": " So that the computer knows, your compiler knows that this is a file of Java."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 164.0,
+      "end": 167.0,
+      "text": " Similarly, if you create a file of C++, then you write dot cpp."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 167.0,
+      "end": 170.0,
+      "text": " If you create a file of C, then you write dot c."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 170.0,
+      "end": 173.0,
+      "text": " If you create a file of Python, then you write dot py."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 173.0,
+      "end": 176.0,
+      "text": " If you create a file of HTML, then you write dot html."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 176.0,
+      "end": 181.0,
+      "text": " Similarly, every file has its own extension, which tells us what is actually in this file."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 181.0,
+      "end": 186.0,
+      "text": " So in this file, we have a lot of Java code, which we are going to write."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 186.0,
+      "end": 189.0,
+      "text": " So here we wrote dot java and we will save it."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 189.0,
+      "end": 193.0,
+      "text": " As soon as we save, this location came that where is this file?"
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 193.0,
+      "end": 200.0,
+      "text": " This file is saved in a folder called Java Programming Language on the desktop of our users."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 200.0,
+      "end": 202.0,
+      "text": " Let's see how it is actually created."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 202.0,
+      "end": 205.0,
+      "text": " Here is our folder, Java Programming Language."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 205.0,
+      "end": 210.0,
+      "text": " And if you notice in this, then a file named javabasics.java has come."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 210.0,
+      "end": 212.0,
+      "text": " We have created this file."
+    },
+    {
+      "number": "1",
+      "title": " Creating java File",
+      "start": 212.0,
+      "end": 214.0,
+      "text": " Now let's come back to our editor."
+    }
+  ],
+  "text": " Hi everyone, today we are going to write our first code in Java. And to write this code, we will use a code editor called Visual Studio Code. Now what is a code editor? Like we used to study any subject, we used to study math, so where did we solve its notes? In the notebook. We used to study science, so we used to make science notes and write them in the notebook and practice. So to write such code, we need a software which is our code editor. Now in the market, there are many code editors available like Visual Studio Code, IntelliJ, Eclipse and many more. If you want, you can use any code editor for this course where Java is run or written. If you do not want to install any software, then there are many online code editors available. How to install them? For that, we have given you some helpful bonus links, videos, plus we have given you the names of some code editors which are very popular in the market. Now all the code editors we have told you are free of cost, means we do not have to pay anything to use them. So running Java and practicing it is completely free. Now we are going to start our first Java code. So you must be seeing this opening window of Visual Studio Code on the screen. Here I have some extra files. This is not happening in your VS Code. Why not? Because I have already written a lot of code in my VS Code, so those files are visible slowly. But if you have just opened it, then the welcome screen will be completely empty. But here there will be an option of start and a new file will be coming below. We can create a new file from the new file. So a new file has been created in our VS Code. And before writing anything in this file, what we will do is save this file. To save the file in a computer, we have pressed Ctrl S. We are going to save this file on the desktop. We will create a new folder on the desktop. We will name it Java Programming Language. We have created the folder. And we will name it javabasics.java. Now we have taken the name of our file javabasics. And what is the extension given to it? It has been given an extension.java. Now what is the extension? Whenever we save a file in our computer, there is always a dot something in the name of that file. You must have noticed that if you have run a laptop or computer in childhood, there were dot txt files. So that is our most basic text file. Where we write only the sentences of English, paragraphs, etc. Similarly, if you want to make a file of Java, then you will always have to add dot java after the name of the file. So that the computer knows, your compiler knows that this is a file of Java. Similarly, if you create a file of C++, then you write dot cpp. If you create a file of C, then you write dot c. If you create a file of Python, then you write dot py. If you create a file of HTML, then you write dot html. Similarly, every file has its own extension, which tells us what is actually in this file. So in this file, we have a lot of Java code, which we are going to write. So here we wrote dot java and we will save it. As soon as we save, this location came that where is this file? This file is saved in a folder called Java Programming Language on the desktop of our users. Let's see how it is actually created. Here is our folder, Java Programming Language. And if you notice in this, then a file named javabasics.java has come. We have created this file. Now let's come back to our editor."
+}

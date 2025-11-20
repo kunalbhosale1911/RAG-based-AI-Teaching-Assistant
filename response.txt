@@ -1,0 +1,7 @@
+"Sum of a and b" is actually covered in Video 9.
+
+In this video, we start by discussing input in Java (Video 9). At around 0 seconds into the video, we're introduced to the concept of summing two variables "a" and "b". We then explore how this concept applies when taking the sum of these two variables in different contexts.
+
+Later on, at about 8.76 seconds into the video, we briefly touch upon the topic of summing two variables earlier in our course.
+
+To answer your question more specifically, I'll guide you to Video 9 (starts at around 0:00) where we dive deeper into input in Java and discuss how it relates to summing variables "a" and "b". Would you like me to elaborate further on this topic?

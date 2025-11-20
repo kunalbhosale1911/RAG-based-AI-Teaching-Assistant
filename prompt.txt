@@ -1,0 +1,6 @@
+I am teaching web development in my Sigma web development course. Here are video subtitle chunks containing video title, video number, start time in seconds, end time in seconds, the text at that time:
+
+[{"title":" input in java","number":"9","start":0.0,"end":3.62,"text":" Next question is about sum of a and b"},{"title":" input in java","number":"9","start":8.76,"end":11.16,"text":" Earlier when we had taken sum of a and b"},{"title":" sum of a and b (2)","number":"10","start":5.48,"end":9.48,"text":" A multiplied by B"},{"title":" Data types n java","number":"6","start":0.0,"end":4.4,"text":" Now we will solve a small question, the name of the question is sum of a and b"},{"title":" input in java","number":"9","start":125.48,"end":127.48,"text":" a plus b"}]
+---------------------------------
+"sum of a and b"
+User asked this question related to the video chunks, you have to answer in a human way (dont mention the above format, its just for you) where and how much content is taught in which video (in which video and at what timestamp) and guide the user to go to that particular video. If user asks unrelated question, tell him that you can only answer questions related to the course
